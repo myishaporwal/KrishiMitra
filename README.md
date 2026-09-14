@@ -1,4 +1,4 @@
-# 🌾 KrishiMitra (कृषि मित्र) — Smart Farming & Crop Advisory Platform
+# 🌾 KrishiMitra — Smart Farming & Crop Advisory Platform
 
 > **An intelligent, region-aware web platform delivering weather-driven crop recommendations, soil nutrient analysis, and real-time farming advisory for Indian farmers.**
 
