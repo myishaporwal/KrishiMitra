@@ -23,7 +23,7 @@
 
 ## 🛠️ Tech Stack
 
-- **Backend**: Python 3, Flask, Flask-SQLAlchemy, Werkzeug
+- **Backend**: Python 3, Flask, Flask-SQLAlchemy
 - **Frontend**: HTML5, CSS3 (Vanilla / Custom Styling), JavaScript (ES6+), Jinja2 Templates
 - **Database**: SQLite / MySQL
 - **APIs & ML Libraries**: OpenWeatherMap API, NumPy, Pandas, Scikit-learn, PyTorch
