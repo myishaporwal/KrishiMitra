@@ -14,8 +14,6 @@
 
 - 🌤️ **Real-Time Weather Advisory**: Integrates live OpenWeatherMap API data (temperature, humidity, rainfall) to guide irrigation schedules.
 - 🌾 **Crop Recommendation System**: Suggests optimal crops based on soil composition (N, P, K levels) and climate parameters.
-- 🧪 **Fertilizer & Soil Health Guidance**: Analyzes soil nutrient deficiencies and suggests targeted fertilizer treatments.
-- 🍃 **Plant Disease Diagnostics**: Visual and symptom-based plant health checking to detect crop diseases early.
 - 📜 **Government Schemes & Subsidy Info**: Easy access to agricultural subsidies, schemes, and market updates for Indian farmers.
 - 📊 **Interactive Dashboard**: Clean, responsive, and easy-to-navigate dashboard built for mobile and desktop screens.
 
